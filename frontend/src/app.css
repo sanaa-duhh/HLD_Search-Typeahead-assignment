@@ -1,0 +1,64 @@
+/* Global reset */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; background: #f8f9fa; }
+input[type="search"]::-webkit-search-cancel-button { display: none; }
+
+/* Search input */
+.search-input {
+  width: 100%;
+  padding: 10px 36px 10px 14px; /* right pad for spinner */
+  font-size: 16px;
+  border: 1.5px solid #d0d0d0;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.search-input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.15);
+}
+
+/* Search button */
+.search-btn {
+  padding: 10px 20px;
+  font-size: 15px;
+  background: #1a73e8;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+.search-btn:hover  { background: #1557b0; }
+.search-btn:active { background: #0d47a1; }
+
+/* Suggestion list items */
+.suggestion-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+  transition: background 0.1s;
+}
+.suggestion-item:hover,
+.suggestion-item--active {
+  background: #f0f4ff;
+}
+
+/* Trending list buttons */
+.trending-btn {
+  flex: 1;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-size: 14px;
+  color: #1a73e8;
+  padding: 0;
+  transition: color 0.1s;
+}
+.trending-btn:hover { color: #1557b0; text-decoration: underline; }
