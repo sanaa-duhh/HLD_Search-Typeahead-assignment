@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Runtime data
+backend/data/wal.log
+
+# Build output
+dist/
+build/
+
+# OS junk
+.DS_Store
+
+# Environment
+.env
+.env.*
